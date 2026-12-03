@@ -3,7 +3,7 @@ Description=Watchtower - Automatic container image updates
 After=network-online.target
 
 [Container]
-Image=docker.io/containrrr/watchtower:latest
+Image=docker.io/containrrr/watchtower:latest@sha256:6dd50763bbd632a83cb154d5451700530d1e44200b268a4e9488fefdfcf2b038
 AutoUpdate=registry
 Volume=/run/podman/podman.sock:/var/run/docker.sock:ro
 Environment=WATCHTOWER_CLEANUP=true
