@@ -3,7 +3,7 @@ Description=Portainer Container Management UI
 After=network-online.target
 
 [Container]
-Image=docker.io/portainer/portainer-ce:latest@sha256:18616fff2998f8ca0e8ebe7f028658ae1682859cf43f212f81a849c1093ad639
+Image=docker.io/portainer/portainer-ce:latest@sha256:5511b5ce4f5d40edc4cacb639e1e901cb13483caebbe921fd8b2818bfe556d6a
 AutoUpdate=registry
 PublishPort=9443:9443
 Volume=portainer_data:/data
