@@ -46,7 +46,7 @@ COPY custom /custom
 # The digest pin records exactly what was built; sync-base-image.yml moves it
 # within a day of each upstream rebuild. To undo a bad base, revert its
 # "chore(base)" commit.
-FROM ghcr.io/ublue-os/bluefin:lts-hwe-testing-50@sha256:cbb30d0cb9919f05f2f4bf8dc6c846bc3fb196f9dcdc5b3232d0ff064b3431a5
+FROM ghcr.io/ublue-os/bluefin:lts-hwe-testing-50@sha256:f1e574707fbddbe5a5e5cba31a17a8078d136a81c666d9fe46c8a9aa1afe1a31
 
 # Image identity - these define how bootc, fastfetch, and the ublue ecosystem
 # recognize your image. Change these to match your project name.
