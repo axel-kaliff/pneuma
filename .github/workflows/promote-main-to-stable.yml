@@ -35,7 +35,7 @@ concurrency:
 jobs:
   promote:
     name: Promote main to stable
-    uses: projectbluefin/actions/.github/workflows/reusable-promote-squash.yml@83a75c6e08f88cd21f5109534130aa9e537b3afc # v1
+    uses: projectbluefin/actions/.github/workflows/reusable-promote-squash.yml@d30de6681b419e9af68bd7d033198963f6d9c2d3 # v1
     with:
       variants: >-
         [{"image":"${{ github.event.repository.name }}"}]
