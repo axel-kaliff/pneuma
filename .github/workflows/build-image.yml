@@ -61,7 +61,7 @@ jobs:
   # image build does — and on schedule runs, even without any commit.
   depsolve-check:
     name: Fast COPR depsolve check
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 20
     steps:
       - name: Checkout
@@ -103,7 +103,7 @@ jobs:
 
   build:
     name: Build and push image
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 360
     permissions:
       contents: read
